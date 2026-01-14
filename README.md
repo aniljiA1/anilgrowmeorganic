@@ -4,7 +4,7 @@ A React + TypeScript application built with Vite that displays artwork data from
 
 🚀 Live Demo
 
-🔗 Deployed URL: 
+🔗 Deployed URL: https://fluffy-madeleine-87c376.netlify.app
 
 🔗
 
